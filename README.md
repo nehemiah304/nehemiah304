@@ -1,40 +1,87 @@
+## Hi there, I'm Nehemiah! 👋
+
 <div align="center">
-
-# Ogunsola Oluwafemi Nehemiah
-
-### Data Analyst — turning raw datasets into decisions
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwafemi-nehemiah-ogunsola/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=flat-square&logo=googlechrome&logoColor=white)](https://www.datascienceportfol.io/nehemiahogunsola00)
-[![Email](https://img.shields.io/badge/femio757%40gmail.com-14B8A6?style=flat-square&logo=gmail&logoColor=white)](mailto:femio757@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=nehemiah304&color=14B8A6&style=flat-square&label=profile+views)
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=14B8A6&center=true&vCenter=true&width=550&lines=Data+Analyst+Intern+%7C+Business+Intelligence;Turning+Data+into+Actionable+Insights;%5BSQL+%7C+Power+BI+%7C+Excel+%7C+Python%5D" alt="Typing SVG" />
 </div>
 
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/oluwafemi-nehemiah-ogunsola/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.datascienceportfol.io/nehemiahogunsola00"><img src="https://img.shields.io/badge/Portfolio-View-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:femio757@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-## About
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nehemiah304&color=14B8A6&style=flat-square&label=profile+views" alt="Profile views" />
+</p>
 
-I'm a Data Analyst who has worked across retail, healthcare, FMCG, HR, and sales-operations datasets — cleaning them, exploring them, and turning them into findings someone can actually act on. My toolkit spans Python and SQL for analysis, Power BI and Excel/Power Query for dashboards and reporting, and Jupyter for exploratory work.
+## 🚀 About Me
 
-Most of my projects follow the same shape: take a real (or realistically messy) dataset, ask a specific business question, and answer it with evidence — trends, top performers, segment breakdowns — rather than just a pile of charts.
+I'm a Data Analyst who turns raw, messy datasets into findings someone can actually act on — across retail, healthcare, FMCG, HR, and sales-operations data.
 
-<br>
+I build dashboards that are decision-focused rather than decorative, and I favor a consistent approach on every project: start with a specific business question, then answer it with evidence — trends, top performers, segment breakdowns — instead of a pile of charts nobody asked for.
 
-## Tech Stack
+I'm particularly interested in **business intelligence, data storytelling, and using dashboards to change what a team decides to do next.**
 
-![Python](https://img.shields.io/badge/Python-14B8A6?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-14B8A6?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-14B8A6?style=flat-square&logo=powerbi&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel%20%2F%20Power%20Query-14B8A6?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-14B8A6?style=flat-square&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-14B8A6?style=flat-square&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-14B8A6?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-14B8A6?style=flat-square&logo=github&logoColor=white)
+## 💼 Current Role
 
-<br>
+### **Data Analyst Intern**
+**Vephla** | *Present*
 
-## Featured Analyses
+Supporting the analytics workflow end-to-end — cleaning and structuring raw data, building Power BI/Excel dashboards, and turning findings into reporting that's ready for a non-technical audience.
+
+## ⭐ Experience
+
+**Data Analyst Intern** — Vephla *(Current)*
+Analytics support: dashboarding, reporting, and data cleaning.
+
+---
+
+**Data Analyst Intern** — Decode Labs
+Applied SQL and Power BI/Excel to real analytical questions as part of the Decode Labs internship program.
+
+---
+
+**Data Analyst** — Long Image Globals
+Delivered data analysis and reporting to support business decisions.
+
+## 🔭 What I'm Working On
+
+- **Portfolio Analytics Projects:** Applying SQL, Power BI, Excel/Power Query, and Python to retail, healthcare, HR, and FMCG datasets — see [Featured Analyses](#-featured-analyses) below
+- **Dashboard Design:** Building Power BI dashboards focused on business KPIs, not just data display
+- **Portfolio Documentation:** Writing up projects so the business question and the answer are both clear, not just the chart
+
+## 🛠️ Core Skills & Technologies
+
+#### 📊 Data Analysis & Visualization
+<p>
+  <img src="https://img.shields.io/badge/SQL-Advanced-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-Advanced-F2C811?style=flat&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-217346?style=flat&logo=microsoft-excel&logoColor=white" />
+</p>
+
+- Complex SQL queries, joins, and aggregations
+- Interactive Power BI dashboards
+- Advanced Excel analysis, PivotTables, and Power Query
+
+---
+
+#### 🐍 Programming
+<p>
+  <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat&logo=python&logoColor=white" />
+</p>
+
+- Exploratory data analysis with Pandas
+- Data cleaning and visualization
+- Jupyter Notebook workflows
+
+---
+
+#### ⚙️ Tools & Workflow
+- Git & GitHub (version control, project documentation)
+- Jupyter Notebook
+- Power Query
+
+## 📁 Featured Analyses
 
 | Project | What it answers | Stack |
 |---|---|---|
@@ -45,9 +92,7 @@ Most of my projects follow the same shape: take a real (or realistically messy) 
 | [**Healthcare Operations Patient Analytics**](https://github.com/nehemiah304/Healthcare-Operations-Patient-Analytics) | Ten EDA questions on hospital patient data — demographics and condition prevalence patterns | Python · Jupyter |
 | [**FMCG Brewery Sales Analytics**](https://github.com/nehemiah304/FMCG-Brewery-Sales-Analytics-SQL-) | Sales patterns across 1,047 transactions spanning Anglophone (Ghana, Nigeria) and Francophone (Benin, Senegal, Togo) West African markets | SQL |
 
-<br>
-
-## GitHub Stats
+## 📈 GitHub Stats
 
 <div align="center">
 
@@ -67,12 +112,10 @@ Most of my projects follow the same shape: take a real (or realistically messy) 
 
 </div>
 
-<br>
+## 📬 Connect
 
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwafemi-nehemiah-ogunsola/)
-[![Portfolio](https://img.shields.io/badge/View%20Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.datascienceportfol.io/nehemiahogunsola00)
-[![Gmail](https://img.shields.io/badge/Email%20Me-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:femio757@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/oluwafemi-nehemiah-ogunsola/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.datascienceportfol.io/nehemiahogunsola00"><img src="https://img.shields.io/badge/View%20Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:femio757@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-000000?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
