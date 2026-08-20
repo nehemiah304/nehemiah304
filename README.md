@@ -16,9 +16,9 @@
 
 ## 🚀 About Me
 
-I'm a Data Analyst who turns raw, messy datasets into findings someone can actually act on — across retail, healthcare, FMCG, HR, and sales-operations data.
+I'm a Data Analyst who turns raw, messy datasets into findings someone can actually act on across retail, healthcare, FMCG, HR, and sales-operations data.
 
-I build dashboards that are decision-focused rather than decorative, and I favor a consistent approach on every project: start with a specific business question, then answer it with evidence — trends, top performers, segment breakdowns — instead of a pile of charts nobody asked for.
+I build dashboards that are decision-focused rather than decorative, and I favor a consistent approach on every project: start with a specific business question, then answer it with evidence trends, top performers, segment breakdowns  instead of a pile of charts nobody asked for.
 
 I'm particularly interested in **business intelligence, data storytelling, and using dashboards to change what a team decides to do next.**
 
