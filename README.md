@@ -85,6 +85,7 @@ Delivered data analysis and reporting to support business decisions.
 
 | Project | What it answers | Stack |
 |---|---|---|
+| [**Lagos Property Market Analysis**](https://github.com/nehemiah304/Lagos-Property-Market-Analysis-Python) | What property really costs across Lagos and what drives the price: web scraped 2,000+ listings, then compared sale prices, rents, price per bedroom and rental yield across 37 areas | Python · Web Scraping · Power BI |
 | [**Sprocket Central Sales & Customer Analysis**](https://github.com/nehemiah304/Sprocket-Central-PTY-Limited-2017-Sales-Customer-Analysis) | Where a bicycle retailer's full-year 2017 revenue and profit actually came from, and which customer segments to target | Power BI · Excel · Power Query |
 | [**Opportunity Tracking: Direct vs. Partner Channel**](https://github.com/nehemiah304/Opportunity-Tracking-Direct-vs-Partner-Channel-Analysis) | How sales opportunity and revenue performance differ between Direct and Partner channels, to guide channel investment | Power BI · Excel · Power Query |
 | [**Remote Work & Job Satisfaction Analysis**](https://github.com/nehemiah304/Remote-Work-Job-Satisfaction-Analysis) | How work location, hours worked, and company support relate to job satisfaction across 5,000 employees | Excel · Power Query |
